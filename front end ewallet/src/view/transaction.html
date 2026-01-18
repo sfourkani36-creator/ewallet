@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transaction</title>
+    <title>Tableau de bord E-Wallet</title>
+  <link rel="stylesheet" href="/src//css/dashboard.css">
+</head>
+<body>
+    <aside class="sidebar">
+    <div class="sidebar-logo">
+      <img src="/assets/e-Wallet6.gif" alt="Logo E-Wallet">
+      <h2>E-Wallet</h2>
+    </div>
+    <ul class="sidebar-menu">
+      <li><a href="dashboard.html">Tableau de bord</a></li>
+      <li class="active"><a href="transaction.html">Transactions</a></li>
+      <li><a href="transfer.html">Virement</a></li>
+      <li><a href="payment.html">Paiement</a></li>
+      <li><a href="recharge.html">Recharge</a></li>
+      <li><a id="logout" style="cursor: pointer;">Se déconnecter</a></li>
+    </ul>
+  </aside>
+
+  <div class="card stats-card">
+        <h3>Transactions récentes</h3>
+
+        <table id ="transactions" class="transactions-table">
+          <select style="background-color: rgb(180, 100, 255); border-radius: 30%;color: aliceblue;" id="choix">
+            <option value="Toutes">Toutes </option>
+            <option value="entrés">Entrées</option>
+            <option value="sorties">Sorties</option>
+          </select>
+          <thead>
+        <tr>
+         <th>Date</th>
+         <th>Description</th>
+         <th>Type</th>
+         <th>Montant</th>
+      </tr>
+     </thead>
+      <tbody id="recents">
+    <!-- Les transactions seront injectées ici -->
+  </tbody>
+        </table>
+      </div>
+      <script type="module" src="/src/controller/transaction.js"></script>
+</body>
+</html>
